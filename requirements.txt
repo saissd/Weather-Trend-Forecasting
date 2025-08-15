@@ -1,0 +1,13 @@
+pandas
+numpy
+matplotlib
+scikit-learn
+statsmodels
+ruptures
+mlflow
+streamlit
+plotly 
+country_converter 
+kaleido
+unidecode 
+psutil
